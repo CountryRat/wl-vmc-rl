@@ -4,6 +4,9 @@
 
 > 独立跨引擎 **MuJoCo + ONNX Runtime** 部署验证、离线对齐校验与双视角对比视频套件见配套仓库：**[CountryRat/wheelbipe_ros2_sim2sim](https://github.com/CountryRat/wheelbipe_ros2_sim2sim)**。
 
+![Wheel-Legged VMC RL Showcase](docs/assets/hero_showcase.gif)
+*MuJoCo 跨引擎零微调闭环对比：上排为修复前基线（`+50 N` 侧推翻倒）与零 DR（`μ = 0.20` 冰面 `0.53 s` 打滑摔倒）；下排为最终版 `DreamWaQ_FricDR` 稳定通过 `μ = 0.20` 冰面并扛住 `+120 N` 强侧推。*
+
 ---
 
 ## 前置环境与支持范围（实测）
